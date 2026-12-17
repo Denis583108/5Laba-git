@@ -1,0 +1,24 @@
+# Бинарники и результаты сборки
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+*.class
+*.pyc
+__pycache__/
+
+# Папки сборки и IDE
+build/
+bin/
+obj/
+Debug/
+Release/
+.vs/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
